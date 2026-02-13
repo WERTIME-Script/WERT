@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://gist.githubusercontent.com/WERTIME-Script/5210956ae98fbcf1f524a51d7245f180/raw/7920b86e0f88319e2d16eec6121e15f7235625fc/gistfile1.txt"))()
